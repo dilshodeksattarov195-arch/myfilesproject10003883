@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "databasefpdate",
+        "uuid": 20820646,
+        "checksum": "0wxgaf"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
